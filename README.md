@@ -5,21 +5,21 @@ This program allows users to add, view, update, and delete student records.
 
 🚀 Features
 
-➕ Add student name and marks
+ 1) ➕ Add student name and marks
 
-👀 View all student records
+ 2) 👀 View all student records
 
-✏️ Update student marks
+ 3) ✏️ Update student marks
 
-❌ Delete student record
+ 4) ❌ Delete student record
 
-🔁 Simple menu-driven interface
+ 5) 🔁 Simple menu-driven interface
 
 🛠️ Technologies Used
 
-Python 3
+ 1) Python 3
 
-Dictionary data structure
+ 2) Dictionary data structure
 
 Conclusion
 
